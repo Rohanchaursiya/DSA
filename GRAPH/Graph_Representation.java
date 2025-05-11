@@ -18,5 +18,6 @@ public class Graph_Representation{
             }
             System.out.println();
         }
+        sc.close();
     }
 }
